@@ -1,4 +1,7 @@
+
 # Lucid Chart Overview
+#### Below is an explanation of our lucid chart we create to serve as an overview of the project. 
+Here is the Chart:
 
 ### PCSetup Table
 The `PCSetup` table serves as the central hub, linking all the components of a PC build together. This table contains foreign keys to the component tables, creating a relationship between the setup and the individual parts (such as GPU, CPU, RAM, etc.).
